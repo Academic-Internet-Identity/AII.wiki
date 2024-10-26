@@ -144,5 +144,3 @@ dfx canister call AII_backend agregarAdmin '(principal "<USER_PRINCIPAL>")'
 For more information, visit the [Internet Computer Developer Documentation](https://internetcomputer.org/docs/current/home). 
 
 ---
-
-Feel free to copy and paste this into the GitHub Wiki editor as shown in your screenshot. Let me know if you'd like further customization!
