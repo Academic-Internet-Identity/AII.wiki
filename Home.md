@@ -1,4 +1,4 @@
-Based on your requirements and the provided content, here is a structured template for the project's wiki page:
+
 
 ---
 
