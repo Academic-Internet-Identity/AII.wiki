@@ -8,6 +8,11 @@
 [![Watch video on Google Drive](https://img.shields.io/badge/Watch%20video%20on-Google%20Drive-blue)](https://drive.google.com/file/d/1mDyerCRnwNef42G6no_yHTnjErZAGBCR/view?usp=drivesdk)  
 [![Play video](https://img.icons8.com/ios/452/play--v1.png)](https://drive.google.com/file/d/1mDyerCRnwNef42G6no_yHTnjErZAGBCR/view?usp=drivesdk)
 
+## Live Application
+
+[![Visit Live Application](https://img.shields.io/badge/Visit%20Live%20Application-ICP-blue)](https://cj2kt-2yaaa-aaaag-qkfoa-cai.icp0.io/)
+
+
 ## Description
 
 The AII (Academic Internet Identity) is a school management platform developed to streamline user, subject, and schedule management at the Universidad Tecnológica Metropolitana de Aguascalientes (UTMA), with potential for broader application. The platform manages profiles for students, administrative staff, and teachers and includes functionalities for data retrieval through HTTP API calls to external services.
